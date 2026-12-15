@@ -123,7 +123,7 @@ export const ventures = {
         "Pioneering digital company operating marquee B2B portals across travel and utility domains. One of India's first companies to take e-commerce to Tier II & III towns — establishing a template for digital distribution in non-metro markets.",
       highlights: [
         "Multi-category B2B internet platform · Tier II/III pioneer",
-        "Structured divestment 2016–17 · Capital recycled into next-gen ventures",
+        "Structured divestment 2016 · Capital recycled into next-gen ventures",
       ],
     },
   ],
@@ -133,7 +133,7 @@ export const ventures = {
     period: "2017 – Ongoing",
     badge: "Early-Stage Incubation & Investment",
     description:
-      "Early-stage incubation and investment platform supporting passionate entrepreneurial teams. Built a portfolio of six ventures across home décor, B2B consumer durables, employment assessment, jewellery, wholesale, and medical appliances — spanning D2C and B2B models.",
+      "Early-stage incubation and investment platform supporting passionate entrepreneurial teams. Built a portfolio of five ventures across B2B consumer durables, employment assessment, jewellery, wholesale, and medical appliances — spanning D2C and B2B models.",
     portfolio: [
       { name: "BrandBuy Store", body: "B2B consumer durables — branded mobiles & smart TVs for neighbourhood stores" },
       { name: "TestMerit", body: "Online employment assessment & HR screening platform" },
