@@ -48,7 +48,15 @@ export default function Academic() {
                 {publications.map((pub) => (
                   <div key={pub.title} className={styles.pub}>
                     <div className={styles.pubKind}>{pub.kind}</div>
-                    <div className={styles.pubTitle}>{pub.title}</div>
+                    <div className={styles.pubTitle}>
+                      {"url" in pub && pub.url ? (
+                        <a href={pub.url} target="_blank" rel="noopener noreferrer" className={styles.pubLink}>
+                          {pub.title}
+                        </a>
+                      ) : (
+                        pub.title
+                      )}
+                    </div>
                     <div className={styles.pubVenue}>{pub.venue}</div>
                   </div>
                 ))}

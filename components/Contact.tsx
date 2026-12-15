@@ -4,7 +4,6 @@ import styles from "./Contact.module.css";
 
 const channels = [
   { label: "Email", value: person.email, href: `mailto:${person.email}`, icon: "✉", accent: "teal" as const },
-  { label: "Phone", value: person.phone.display, href: person.phone.href, icon: "☎", accent: "gold" as const },
   {
     label: "LinkedIn",
     value: person.linkedin.display,

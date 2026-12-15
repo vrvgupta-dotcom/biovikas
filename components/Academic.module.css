@@ -40,7 +40,7 @@
 }
 
 .institution {
-  color: var(--teal);
+  color: var(--gold-light);
   font-size: 13px;
   font-weight: 600;
   margin-bottom: 12px;
@@ -170,4 +170,15 @@
     grid-template-columns: 1fr;
     gap: 28px;
   }
+}
+
+.pubLink {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.pubLink:hover {
+  color: var(--gold-light);
 }

@@ -5,9 +5,8 @@ export type Accent = "teal" | "gold" | "tealDark" | "navy";
 export const person = {
   name: "Vikas Gupta",
   location: "New Delhi, India",
-  tagline: "Entrepreneur · Educator · Board Advisor · Leadership Coach",
-  email: "vrv.gupta@gmail.com",
-  phone: { display: "(+91) 9212201149", href: "tel:+919212201149" },
+  tagline: "Entrepreneur · Educator · Board Advisor",
+  email: "hello@vikasgupta.world",
   linkedin: { display: "linkedin.com/in/vikas1gupta", href: "https://linkedin.com/in/vikas1gupta" },
 };
 
@@ -25,6 +24,10 @@ export const hero = {
     "IIM Ahmedabad alumnus, Company Secretary, and differently abled entrepreneur with two decades of experience founding and scaling businesses across distribution, real estate, food & agri, investing, and retail innovation.",
   stats: [
     { value: "20+", label: "Years of Entrepreneurship" },
+    // TODO(owner): "5 Ventures Founded" matches the five ventures listed below (LandEdge, Growth Originator,
+    // Spring Lake Mart, Commsoft, Imaginitiate). "6 Portfolio Investments" matches Imaginitiate's "portfolio of
+    // six ventures", but only five portfolio companies are named; the sixth tile is "Full Investment Cycle".
+    // Confirm the sixth portfolio company, or change the count to 5.
     { value: "5", label: "Ventures Founded" },
     { value: "6", label: "Portfolio Investments" },
     { value: "IIMA", label: "PGDM Alumnus" },
@@ -104,6 +107,7 @@ export const ventures = {
     {
       name: "Spring Lake Mart",
       role: "Founder",
+      // TODO(owner): is Spring Lake Mart ongoing ("2022 – Present") or did it end ("2022 – YYYY")? Not in the repo.
       period: "2022",
       badge: "Retail-Tech",
       accent: "tealDark" as Accent,
@@ -117,6 +121,8 @@ export const ventures = {
     {
       name: "Commsoft Infotech",
       role: "Founding Director",
+      // TODO(owner): give exact years in the "YYYY – YYYY" format used elsewhere (e.g. "2002 – 2017").
+      // The start year isn't in the repo, and the divestment is given only as "2016–17".
       period: "Early 2000s – 2016–17",
       badge: "B2B Digital",
       accent: "navy" as Accent,
@@ -128,6 +134,7 @@ export const ventures = {
       ],
     },
   ],
+  // TODO(owner): see the stats note in `hero` on the six-vs-five portfolio count.
   platform: {
     name: "Imaginitiate Ventures",
     role: "Founder, Chief Mentor & Lead Investor",
@@ -184,7 +191,7 @@ export const advisory = {
       warm: true,
     },
     {
-      title: "Strategic Advisory Board — ICWAI Railway Project",
+      title: "Strategic Advisory Board — ICMAI (formerly ICWAI) Railway Project",
       body: "Government infrastructure initiative driving railway sector reform.",
       accent: "teal" as Accent,
       warm: false,
@@ -240,6 +247,7 @@ export const academic = {
       kind: "Article · 2025",
       title: "India's Disability Rights Crisis: 27 Million Left Behind",
       venue: "Disabled World, USA",
+      url: "https://www.disabled-world.com/editorials/india-crisis.php",
     },
   ],
   honours: [
